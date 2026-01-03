@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --branco-principal: #FFFFFF;
+    --botao-azul: #167BF7;
+    --cinza-secundario: #C0C0C0;
+    --cor-de-fundo: #00030C;
+    --botao-azul-efeito: #3c92fa;
+}
+
+*{
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--branco-principal);
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    
+    
+}
+
+h1 {
+    color: var(--branco-principal);
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.principal{
+    background-image: url("assets/Background.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    align-items: center;
+    text-align: center;
+
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.container__botao{
+    background-color: var(--botao-azul);
+    color: var(--branco-principal);
+    text-decoration: none;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.container__botao_secundario {
+    background-color: transparent;
+    text-decoration: none;
+    color: var(--branco-principal);
+    border: 0.125rem solid var(--branco-principal);
+}
+
+.container__aviso {
+    font-size: 0.75rem;
+    color: var(--cinza-secundario);
+}
+
+.container__imagem{
+    margin: 1em 0 2em 0;
+}
+
+.container__caixa{
+    width: 588px;
+    margin: 0 6rem;
+    padding: 0 7rem;
+}
+
+.secundario__imagem{
+    width: 80%;
+}
+
+.secundario {
+    align-items: center;
+    margin: 0 15rem;
+}
+
+.descricao__titulo{
+    font-size: 3rem;
+    font-size: 700;
+    margin-bottom: 0.1rem;
+}
+
+.descricao__paragrafo {
+    font-size: 1rem;
+    color: var(--cinza-secundario);
+}
+
+
+.terciario__imagem {
+    width: 70%;
+}
+
+.terciario {
+    align-items: center;
+    margin: 0 18rem;
+}
+
+.secundario__botao {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.container__descricao{
+    padding: 2rem;
+}
+
+.dispositivos {
+    margin: 10rem 0;
+}
+
+.subtitulo__dispositivos{
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 48px;
+}
+
+.container__dispositivos{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.h3__dispositivos {
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.conteudo__footer {
+    display: flex;
+    margin-top: 12rem;
+    flex-flow: column;
+    align-items: center;
+}
+
+.img__footer{
+    width: 102px;
+    height: 35.28px;
+    margin-bottom: 2rem;
+}
+
+.lista__footer{
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.creditos__footer  {
+    margin: 1.5rem 7rem 6.25rem 7rem;
+    padding: 0 10rem;
+    text-align: center;
+    
+   
+}
+
+.creditos__p__footer{
+    font-size: 14px;
+    color: var(--cinza-secundario);
+}
+
+.paragrafo_footer:hover{
+    color: var(--botao-azul);
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.container__botao:hover{
+    background-color: var(--botao-azul-efeito);
+    color: var(--cor-de-fundo);
+    transition: 0.2s ease-in-out;
+}
+
